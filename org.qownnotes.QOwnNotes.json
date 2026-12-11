@@ -63,8 +63,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.5/qownnotes-26.12.5.tar.xz",
-                    "sha256": "8d3b1fa8eb7c1ac9b6bcbe71b833f171c45a9ff8cd389ba445d11909d910b9bc",
+                    "url": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.7/qownnotes-26.12.7.tar.xz",
+                    "sha256": "480495496d332df181f4d8134e4b6662d46eb36deff8103caab1736177c4b761",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/pbek/QOwnNotes/releases/latest",
