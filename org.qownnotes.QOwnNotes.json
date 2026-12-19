@@ -40,9 +40,9 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://codeload.github.com/libgit2/libgit2/tar.gz/refs/tags/v1.9.8",
+                    "url": "https://codeload.github.com/libgit2/libgit2/tar.gz/refs/tags/v2.0.0",
                     "dest-filename": "libgit2.tar.gz",
-                    "sha256": "392a850a06ae1810364c0bbdf0c7c25c969a0b9191455a44c256b8c65d4fa4ff",
+                    "sha256": "8abf4c52a1494031a50ba2e9627027dee21a0c8b146b83b4c913eec21d9782f5",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/libgit2/libgit2/releases/latest",
